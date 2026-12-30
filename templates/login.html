@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block container %}
+    <h3><a class="home-link" href="register">Sign Up If Dont Sign Up yet !!</a><br><br></h3>
+    <h2> Login User </h2>
+    <form method="POST" action="/login_u">
+        <label for="username"> Username:</label>
+        <input type="text" id="username" name="username" required><br><br>
+        <label for="password"> Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+        <input type="submit" value="Login"><br><br>
+    </form>
+    
+
+{% endblock %}

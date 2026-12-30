@@ -1,0 +1,116 @@
+AASHTO LRFD Bridge Design Specifications 2020
+Generated: 2026-09-18T11:31:08
+
+========================================================================
+1. GEOMETRY
+========================================================================
+b1                    = 2.0000 m
+b2                    = 2.0000 m
+b3                    = 2.3900 m
+bt                    = 5.0000 m
+t1                    = 0.5000 m
+t2                    = 0.5000 m
+t3                    = 1.5000 m
+h1                    = 1.0000 m
+h2                    = 1.0000 m
+h3                    = 3.0000 m
+h4                    = 2.0000 m
+hpassive              = 1.7600 m
+H_active              = 6.7787 m
+Weight of the Concrete Structure      = 25.2000 t/m
+Weight of the Soil Over the Structure = 22.7493 t/m
+
+========================================================================
+2. SOIL AND SEISMIC PARAMETERS
+========================================================================
+Phi_Backfill          = 30.00 deg
+Gamma_backfill        = 1.900 t/m3
+Gamma_soil            = 1.750 t/m3
+Gamma_body            = 2.400 t/m3
+Phi_Soil              = 22.00 deg
+Su_Soil               = 5.100 t/m2
+Foundation Type               = Wall is on a Soil Foundation
+Soil Beneath Foundation Type  = Soil Beneath Foundation is Cohesive
+Ultimate Bearing Stress = 30.00 t/m2
+Alfa                  = 17.30 deg
+delta                 = 0.00 deg
+Ax                    = 0.300
+kh (Seismic Horizontal Accelaration Coefficient (Page 1502))= 0.150
+Kactive_Static        = 0.4181
+Kactive_Dynamic       = 0.6188
+Kpassive_Static       = 2.1980
+Kpassive_Dynamic      = 1.9569
+Static Active Force   = 18.2520 t/m
+Dynamic Active Force  = 27.0145 t/m
+
+========================================================================
+3. STRENGTH LIMIT STATE
+========================================================================
+3.1 Eccentricity  (AASHTO 11.6.3.3, p.1500)
+    Load factors (According to Figure C11.5.6.2 Page (1489)):
+    Active Soil Pressure= 1.5, soil Weight = 1.0, Wall Body Weight = 0.9
+    Eccentricity      = 0.6223 m
+    Maximum Allowable Eccentricity at Strength Limit State = 1.6667 m
+    Overturning D/C at this Load Combination = 0.4204
+    Maximum and Minimum Stress on Soil = 15.8710 and 2.3008 t/m2
+    Status = Pass
+
+3.2 Sliding  (AASHTO 11.6.3.6, p.1500 / 10.6.3.4, p.1380)
+    Load factors (According to Figure C11.5.6.2 Page (1489)):
+    Active Soil Pressure= 1.5, soil Weight = 1.0, Wall Body Weight = 0.9
+    Resistance Factors According to Table 10.5.5.2.2-1 Page (1338)
+    Nominal Frictional Resistance Force = 25.5000 t/m
+    Nominal Passive Resistance Force= 5.9574 t/m
+    Factored Resistant Forces = 24.6537 t/m
+    Factored Sliding Force    = 27.3780 t/m
+    D/C               = 1.1105
+    Status            = Fail
+
+3.3 Bearing  (AASHTO 11.6.3.2, p.1497)
+    Load factors (According to Figure C11.5.6.1 Page (1489)):
+    Load Factor 01:
+    Active Soil Pressure= 1.5, soil Weight = 1.35, Wall Body Weight = 1.25
+    Load Factor 02:
+    Active Soil Pressure= 1.5, soil Weight = 1.00, Wall Body Weight = 0.9
+    Maximum Factored Stress on Foundation Soil   = 13.9145 t/m2
+    Allowable Stress (0.55 qu According to Page (1493)) = 16.5000 t/m2
+    D/C               = 0.8433
+    Status            = Pass
+
+========================================================================
+4. EXTREME EVENT LIMIT STATE
+========================================================================
+This Section is in Accordance to AASHTO 11.6.5 Page(1501)
+Load factors = 1.0, According to Figure C11.5.6-4 Page (1491)
+
+According to Page 1502, Two Loading Shall Be Condidered:
+  State 01:((
+  Dynamic Lateral Earth Force + 0.5 Inertial Seismic Loading of the Mass))
+
+  State 02:((
+  max(0.5 Dynamic Lateral Earth Force, Static Lateral Earth Force) +
+      0.5 Inertial Seismic Loading of the Mass))
+
+4.1 Eccentricity  (AASHTO 11.6.5, p.1501)
+    Eccentricity Value at State 01           = 1.0926 m
+    Eccentricity Value at State 02           = 0.5426 m
+    Allowable Eccentricity (Equal to 0.4 Foundation Width) = 2.0000 m
+    Status            = Pass
+
+4.2 Sliding  (AASHTO 10.6.3.4 Page (1380))
+    Active Soil Dynamic Force                                 = 30.3407 t/m
+    Nominal Friction Resistance                               = 25.5000 t/m
+    Nomonal Dynamic Passive Force Resistance (Using hpassive) = 5.3040 t/m
+    Factored Resistance Forces                                = 30.8040 t/m
+    Demand/Capacity                                           = 0.9850
+    Status                                                    = Pass
+
+4.3 Bearing   (AASHTO 11.6.3.2 Page (1497))
+    Maximum Factored Stress on Foundation Soil  = 17.0342 t/m2
+    Allowable Stress (According to AASHTO 11.5.8.) = 24.0000 t/m2
+    D/C               = 0.7098
+    Status            = Pass
+
+========================================================================
+END OF REPORT
+========================================================================
